@@ -1,0 +1,6 @@
+{
+  "name": "Silva Segurança Maricá",
+  "description": "Instalação e configuração de câmeras de segurança em Maricá e região. Mais controle sobre seus ambientes e tranquilidade para sua casa ou empresa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

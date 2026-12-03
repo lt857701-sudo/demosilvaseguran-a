@@ -1,0 +1,118 @@
+{
+  "company": {
+    "name": "Silva Segurança Maricá",
+    "shortName": "SILVA SEGURANÇA",
+    "city": "Maricá · RJ",
+    "location": "Maricá — Rio de Janeiro",
+    "whatsappNumber": "5521999647878",
+    "whatsappDisplay": "(21) 99964-7878",
+    "instagramHandle": "@silvasegurancamarica",
+    "instagramUrl": "https://www.instagram.com/silvasegurancamarica/",
+    "googleMapsUrl": "https://www.google.com/maps/place/Silva+Seguran%C3%A7a+Maric%C3%A1,+c%C3%A2meras/",
+    "googleRating": "5,0",
+    "googleReviewsCount": 127
+  },
+  "images": {
+    "hero": "/images/hero-seguranca.jpg",
+    "instalacao": "/images/instalacao-cameras.jpg",
+    "celular": "/images/monitoramento-celular.jpg",
+    "manutencao": "/images/manutencao-cameras.jpg",
+    "suporte": "/images/suporte-tecnico.jpg",
+    "sobre": "/images/manutencao-cameras.jpg",
+    "residencia": "/images/residencia-seguranca.jpg",
+    "contatoBanner": "/images/residencia-seguranca.jpg"
+  },
+  "navigation": [
+    { "href": "#inicio", "label": "Início" },
+    { "href": "#servicos", "label": "Serviços" },
+    { "href": "#sobre", "label": "Sobre nós" },
+    { "href": "#avaliacoes", "label": "Avaliações" },
+    { "href": "#contato", "label": "Contato" }
+  ],
+  "trustIndicators": [
+    { "icon": "location_on", "label": "Atendimento em Maricá e região" },
+    { "icon": "verified_user", "label": "Instalação cuidadosa" },
+    { "icon": "smartphone", "label": "Configuração de acesso pelo celular" },
+    { "icon": "support_agent", "label": "Suporte técnico" }
+  ],
+  "services": [
+    {
+      "id": "cameras-seguranca",
+      "contactOption": "Instalação",
+      "icon": "videocam",
+      "title": "Câmeras de Segurança",
+      "description": "Instalação de sistemas de câmeras para residências e estabelecimentos comerciais. Mais controle e acompanhamento dos ambientes.",
+      "image": "/images/instalacao-cameras.jpg",
+      "imageAlt": "Técnico realizando instalação de câmera de segurança em residência moderna",
+      "whatsappMessage": "Olá, Silva Segurança Maricá! Gostaria de solicitar um orçamento para instalação de câmeras de segurança."
+    },
+    {
+      "id": "configuracao-celular",
+      "contactOption": "Configuração",
+      "icon": "smartphone",
+      "title": "Configuração pelo Celular",
+      "description": "Configure seu sistema para acompanhar as imagens diretamente pelo smartphone, com orientação para utilização do aplicativo.",
+      "image": "/images/monitoramento-celular.jpg",
+      "imageAlt": "Smartphone exibindo imagens de câmeras de segurança em aplicativo",
+      "whatsappMessage": "Olá, Silva Segurança Maricá! Gostaria de solicitar um orçamento para configuração de câmeras pelo celular."
+    },
+    {
+      "id": "manutencao-troca",
+      "contactOption": "Manutenção",
+      "icon": "build",
+      "title": "Manutenção e Troca",
+      "description": "Sua câmera apresentou problemas? Avaliamos a necessidade de ajustes, manutenção ou substituição de equipamentos.",
+      "image": "/images/manutencao-cameras.jpg",
+      "imageAlt": "Profissional técnico realizando manutenção e ajustes em câmera de CFTV",
+      "whatsappMessage": "Olá, Silva Segurança Maricá! Preciso de orçamento para manutenção ou troca de câmeras de segurança."
+    },
+    {
+      "id": "suporte-tecnico",
+      "contactOption": "Outro",
+      "icon": "settings_suggest",
+      "title": "Suporte Técnico",
+      "description": "Orientação e assistência para configuração e funcionamento adequado do seu sistema de segurança.",
+      "image": "/images/suporte-tecnico.jpg",
+      "imageAlt": "Técnico configurando sistema de gravação e câmeras de segurança",
+      "whatsappMessage": "Olá, Silva Segurança Maricá! Preciso de suporte técnico para o meu sistema de segurança."
+    }
+  ],
+  "remoteFeatures": [
+    "Visualização pelo smartphone",
+    "Configuração do aplicativo",
+    "Orientação para utilização",
+    "Mais praticidade no uso"
+  ],
+  "differentials": [
+    {
+      "icon": "handshake",
+      "title": "Atendimento próximo",
+      "description": "Entendimento das necessidades de cada cliente.",
+      "spanFullOnTablet": false
+    },
+    {
+      "icon": "construction",
+      "title": "Instalação cuidadosa",
+      "description": "Atenção aos detalhes e à organização do serviço.",
+      "spanFullOnTablet": false
+    },
+    {
+      "icon": "menu_book",
+      "title": "Orientação técnica",
+      "description": "Ajuda para entender e utilizar seu sistema.",
+      "spanFullOnTablet": false
+    },
+    {
+      "icon": "tune",
+      "title": "Soluções adequadas",
+      "description": "Equipamentos e configurações de acordo com cada ambiente.",
+      "spanFullOnTablet": false
+    },
+    {
+      "icon": "map",
+      "title": "Atendimento regional",
+      "description": "Empresa localizada em Maricá, RJ.",
+      "spanFullOnTablet": true
+    }
+  ]
+}

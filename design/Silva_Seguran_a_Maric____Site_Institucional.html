@@ -1,0 +1,843 @@
+<!DOCTYPE html><html lang="pt-BR" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silva Segurança Maricá — Câmeras de Segurança, Instalação e Suporte Técnico</title>
+  <meta name="description" content="Instalação e configuração de câmeras de segurança em Maricá e região. Mais controle sobre seus ambientes e tranquilidade para sua casa ou empresa.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="69f9f0b9afa91710===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-deep': '#071A33',
+        'tech-blue': '#087FC5',
+        'sky-accent': '#35B5F4',
+        'surface-gray': '#F3F6FA',
+        'whatsapp': '#16C766',
+        'on-whatsapp': '#071A33',
+        'primary': '#071A33',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D5E3FF',
+        'on-primary-container': '#091C35',
+        'secondary': '#00639B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E8F2FF',
+        'on-secondary-container': '#001D33',
+        'surface': '#FFFFFF',
+        'on-surface': '#071A33',
+        'surface-container-low': '#F3F6FA',
+        'surface-container': '#EAF1FF',
+        'on-surface-variant': '#38485D',
+        'outline': '#8292AA',
+        'outline-variant': '#D3E4FE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['38px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .reveal-section {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 280ms cubic-bezier(0.2, 0, 0, 1), transform 280ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-section {
+        transition: none;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- SEÇÃO 01 — HEADER -->
+    <header class="sticky top-0 z-40 bg-surface/95 border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Logotipo -->
+        <a href="#inicio" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-accent rounded-md p-1">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-navy-deep text-sky-accent shrink-0" aria-hidden="true">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <circle cx="12" cy="11" r="3"></circle>
+            </svg>
+          </span>
+          <span class="flex flex-col leading-none">
+            <span class="font-headline text-title-md text-on-surface tracking-tight" data-design-text-token="title-md">SILVA SEGURANÇA</span>
+            <span class="font-label text-label-sm text-secondary tracking-widest uppercase" data-design-text-token="label-sm">Maricá · RJ</span>
+          </span>
+        </a>
+
+        <!-- Menu Desktop -->
+        <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#inicio" class="font-label text-label-lg text-on-surface hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Início</a>
+          <a href="#servicos" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Serviços</a>
+          <a href="#sobre" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Sobre nós</a>
+          <a href="#avaliacoes" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Avaliações</a>
+          <a href="#contato" class="font-label text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-state-change" data-design-text-token="label-lg">Contato</a>
+        </nav>
+
+        <!-- Ação Header + Menu Mobile -->
+        <div class="flex items-center gap-gutter-sm">
+          <a href="https://wa.me/5521999647878?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20Silva%20Seguran%C3%A7a%20Maric%C3%A1." target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-secondary text-on-secondary font-label text-label-lg hover:bg-navy-deep transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-accent">
+            <span data-design-text-token="label-lg">Solicitar orçamento</span>
+          </a>
+
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-low text-on-surface hover:bg-surface-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-accent">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menu Mobile Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-outline-variant bg-surface px-gutter-md py-gutter-lg">
+        <nav aria-label="Navegação mobile" class="flex flex-col gap-gutter-md">
+          <a href="#inicio" class="mobile-nav-link font-label text-label-lg text-on-surface py-1" data-design-text-token="label-lg">Início</a>
+          <a href="#servicos" class="mobile-nav-link font-label text-label-lg text-on-surface-variant py-1" data-design-text-token="label-lg">Serviços</a>
+          <a href="#sobre" class="mobile-nav-link font-label text-label-lg text-on-surface-variant py-1" data-design-text-token="label-lg">Sobre nós</a>
+          <a href="#avaliacoes" class="mobile-nav-link font-label text-label-lg text-on-surface-variant py-1" data-design-text-token="label-lg">Avaliações</a>
+          <a href="#contato" class="mobile-nav-link font-label text-label-lg text-on-surface-variant py-1" data-design-text-token="label-lg">Contato</a>
+          <a href="https://wa.me/5521999647878?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20Silva%20Seguran%C3%A7a%20Maric%C3%A1." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg mt-2">
+            <span data-design-text-token="label-lg">Solicitar orçamento</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SEÇÃO 02 — HERO PRINCIPAL -->
+      <section id="inicio" class="bg-surface pt-gutter-md pb-gutter-lg md:pt-gutter-lg md:pb-gutter-xl">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+          <div class="relative rounded-xl overflow-hidden bg-surface-container min-h-[560px] md:min-h-[640px] flex items-end">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWXb5j8niiNPRhuCj0xqmG5UQgmqbgqMoa9N695a_-ORxabUQWCsFzsRzqSxGPYNIkrn9lkvwABTzWWSUX5NDidfYMwgBWAstF1QxAFY9rMVq993kjFjzYKz2XsLrEPU_5QKUTUYjK7fMuhe-f9FmSlpl1nTfcY8xIvoc9oK96ZpWsnIXxYhEAaL_NhMiQrO0jtLYhAbITKMHr8ErhTEoAhXkTwV2Lm_29PZIr2cSf2na9b59UNaIscw" alt="Técnico da Silva Segurança Maricá instalando câmera de segurança em residência moderna" class="absolute inset-0 w-full h-full object-cover object-top" data-stitch-original-src="03e524771df4cc98===../../images/hero_seguranca.jpg">
+            <div class="absolute inset-x-0 bottom-0 h-4/5 bg-gradient-to-t from-navy-deep/95 via-navy-deep/65 to-transparent" aria-hidden="true"></div>
+
+            <div class="relative z-10 w-full p-gutter-lg md:p-gutter-xl lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+              <!-- Conteúdo Principal (Inferior Esquerdo, sobre o scrim suave) -->
+              <div class="lg:col-span-7 flex flex-col gap-gutter-md pt-44 lg:pt-0">
+                <span class="inline-flex self-start px-3 py-1 rounded-full bg-navy-deep/90 font-label text-label-sm text-sky-accent uppercase tracking-wider" data-design-text-token="label-sm">
+                  Segurança Eletrônica em Maricá
+                </span>
+
+                <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-primary text-balance" data-design-text-token="display-lg">
+                  Sua segurança em boas mãos.
+                </h1>
+
+                <p class="font-body text-body-md text-on-primary max-w-xl text-pretty" data-design-text-token="body-md">
+                  Instalação e configuração de câmeras de segurança para sua casa ou empresa. Mais controle sobre seus ambientes e tranquilidade para o seu dia a dia.
+                </p>
+
+                <!-- Botões CTA -->
+                <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+                  <a href="https://wa.me/5521999647878?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20c%C3%A2meras%20de%20seguran%C3%A7a." target="_blank" rel="noopener noreferrer" data-component-id="button-whatsapp" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95 transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-accent">
+                    <span data-design-text-token="label-lg">Solicitar um orçamento</span>
+                    <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">arrow_forward</span>
+                  </a>
+
+                  <a href="#servicos" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-surface text-on-surface font-label text-label-lg hover:bg-surface-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-accent">
+                    <span data-design-text-token="label-lg">Conheça nossos serviços</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Coluna Direita: Tags Flutuantes + Card de Solicitação Rápida (estilo referência) -->
+              <div class="hidden lg:flex lg:col-span-5 flex-col items-end gap-gutter-md">
+                <!-- Pílulas de destaque acima do card -->
+                <div class="flex flex-wrap justify-end gap-gutter-sm max-w-sm">
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface/95 text-on-surface font-label text-label-sm shadow-sm">
+                    <span class="material-symbols-outlined text-secondary" style="font-size: 16px;" aria-hidden="true">videocam</span>
+                    <span data-design-text-token="label-sm">Instalação de câmeras</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface/95 text-on-surface font-label text-label-sm shadow-sm">
+                    <span class="material-symbols-outlined text-secondary" style="font-size: 16px;" aria-hidden="true">smartphone</span>
+                    <span data-design-text-token="label-sm">Configuração pelo celular</span>
+                  </span>
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface/95 text-on-surface font-label text-label-sm shadow-sm">
+                    <span class="material-symbols-outlined text-secondary" style="font-size: 16px;" aria-hidden="true">support_agent</span>
+                    <span data-design-text-token="label-sm">Suporte técnico</span>
+                  </span>
+                </div>
+
+                <!-- Card de Solicitação Rápida -->
+                <div class="bg-surface/95 rounded-xl p-gutter-lg border border-outline-variant shadow-lg max-w-sm w-full flex flex-col gap-gutter-md">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Solicite um Orçamento</h2>
+                    <span class="inline-flex items-center gap-1 text-secondary font-label text-label-sm tabular-nums" data-design-text-token="label-sm">
+                      <span class="material-symbols-outlined" style="font-size: 16px; font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                      5,0
+                    </span>
+                  </div>
+
+                  <form id="hero-whatsapp-form" class="flex flex-col gap-gutter-sm">
+                    <label class="flex flex-col gap-1">
+                      <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Nome</span>
+                      <input id="hero-nome" type="text" required placeholder="Seu nome" class="w-full rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-sm text-on-surface placeholder:text-outline focus:border-tech-blue focus:ring-2 focus:ring-sky-accent focus:outline-none">
+                    </label>
+                    <label class="flex flex-col gap-1">
+                      <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">WhatsApp</span>
+                      <input id="hero-whatsapp" type="tel" inputmode="numeric" required placeholder="(21) 99999-9999" class="w-full rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-sm text-on-surface placeholder:text-outline focus:border-tech-blue focus:ring-2 focus:ring-sky-accent focus:outline-none">
+                    </label>
+                    <label class="flex flex-col gap-1">
+                      <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">O que precisa</span>
+                      <select id="hero-servico" class="w-full rounded-md border border-outline-variant bg-surface px-3 py-2 font-body text-body-sm text-on-surface focus:border-tech-blue focus:ring-2 focus:ring-sky-accent focus:outline-none">
+                        <option value="Instalação de câmeras">Instalação de câmeras</option>
+                        <option value="Configuração pelo celular">Configuração pelo celular</option>
+                        <option value="Manutenção ou troca">Manutenção ou troca</option>
+                        <option value="Suporte técnico">Suporte técnico</option>
+                      </select>
+                    </label>
+                    <button type="submit" class="mt-1 w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-3 rounded-full bg-primary text-on-primary font-label text-label-md hover:bg-secondary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-accent">
+                      <span data-design-text-token="label-md">Enviar pelo WhatsApp</span>
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 03 — FAIXA DE CONFIANÇA -->
+      <section aria-label="Indicadores de atendimento" class="bg-surface border-y border-outline-variant py-gutter-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md md:gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-secondary-container text-secondary shrink-0">
+                <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+              </span>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Atendimento em Maricá e região</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-secondary-container text-secondary shrink-0">
+                <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+              </span>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Instalação cuidadosa</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-secondary-container text-secondary shrink-0">
+                <span class="material-symbols-outlined" aria-hidden="true">smartphone</span>
+              </span>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Configuração de acesso pelo celular</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-secondary-container text-secondary shrink-0">
+                <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+              </span>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Suporte técnico</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 04 — NOSSOS SERVIÇOS -->
+      <section id="servicos" class="bg-surface-container-low py-section-sm md:py-section reveal-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Nossos Serviços</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Tecnologia e proteção para o que é importante.
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Soluções em segurança eletrônica pensadas para as necessidades de cada ambiente.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- CARD 01 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group bg-surface rounded-xl border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5 flex flex-col h-full">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDDHAfldfxFLeZoUuHE4O1tiDjEIXRNNbwRy3ED8yh7z2kZLHe8RZYNkCwoH4TpYdoJxLFSiT0pGe0JP4S9U_VCq9itEJDQzOHpheEF3cB6YBGG7ARafpYORuijhi1OW4CcxA27UjoGFyAWOsLwOX3tpk0T0A12gWUTNC_B-kcc8DYIeonIyXZdZy892pub6iibb2mlGL_mMY2XWHnoiV7G3iNH65ynCPUEM5nw-Iqkxl1ySLl9VdGt-QbXmYI" alt="Técnico realizando instalação de câmera de segurança em residência moderna" class="w-full h-full object-cover" data-stitch-original-src="31e529252627d4dc===../../images/instalacao_cameras.jpg">
+              </div>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-sm flex-1">
+                <header class="flex items-center gap-gutter-sm">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-secondary-container text-secondary shrink-0">
+                    <span class="material-symbols-outlined" aria-hidden="true">videocam</span>
+                  </span>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Câmeras de Segurança</h3>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Instalação de sistemas de câmeras para residências e estabelecimentos comerciais. Mais controle e acompanhamento dos ambientes.
+                </p>
+              </div>
+            </article>
+
+            <!-- CARD 02 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group bg-surface rounded-xl border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5 flex flex-col h-full">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDgEZYa0m2cm1ibq8Y2Y0pj8MWub3lyzCNteOewsjLJ-iilOAGyfcElHih5lwm08oi_aulxeZkalL6ZTFm6EDRgj3CGmGaFHIDpp7IrVz3Z6Runnwy0vOqqAvojEH2g_9W9ybLkc7bBxp8fAV7J28HeZmkkXlXpW33FYfhEZh8mYI4IKLWrhBx7uL11L52-trm-TyWmReab81NP-dXBZYBtqoXtJLN5Lc3_tiPXtr0-5NawwSn31U4nijn6T-3AuzU" alt="Smartphone exibindo imagens de câmeras de segurança em aplicativo" class="w-full h-full object-cover" data-stitch-original-src="a59e8192ce0387d5===../../images/monitoramento_celular.jpg">
+              </div>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-sm flex-1">
+                <header class="flex items-center gap-gutter-sm">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-secondary-container text-secondary shrink-0">
+                    <span class="material-symbols-outlined" aria-hidden="true">smartphone</span>
+                  </span>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Configuração pelo Celular</h3>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Configure seu sistema para acompanhar as imagens diretamente pelo smartphone, com orientação para utilização do aplicativo.
+                </p>
+              </div>
+            </article>
+
+            <!-- CARD 03 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group bg-surface rounded-xl border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5 flex flex-col h-full">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBe83pxiXj1y9pTe5skm7UcxJNCOXhN6gY5PGNZkhWFGZmHs451s_nPx6ug2iiJyMhxq5iUdYCDo-wyYCLrEvSNrvjBcPI4ZcMtJhylPzHHf95P71bBIQAV4QZYPX1p4S87u4LI_EjoiA3ESdwpKgNr2vMNfW8ZJEhT0ILFRw9EHpOC3Q3e2MN9dnzh2k-Pl0de7q0cA7itOOeBBZ5pYclT1KrNW6ifnd6NJW_rDED1eN9PnpxUWgQ3UcIZUbU" alt="Profissional técnico realizando manutenção e ajustes em câmera de CFTV" class="w-full h-full object-cover" data-stitch-original-src="66c473e73f68f48c===../../images/manutencao_cameras.jpg">
+              </div>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-sm flex-1">
+                <header class="flex items-center gap-gutter-sm">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-secondary-container text-secondary shrink-0">
+                    <span class="material-symbols-outlined" aria-hidden="true">build</span>
+                  </span>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Manutenção e Troca</h3>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Sua câmera apresentou problemas? Avaliamos a necessidade de ajustes, manutenção ou substituição de equipamentos.
+                </p>
+              </div>
+            </article>
+
+            <!-- CARD 04 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group bg-surface rounded-xl border border-outline-variant overflow-hidden shadow-sm hover:shadow-md transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5 flex flex-col h-full">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpDkchv_pIAI1YIRYNt3iLrkLWvCRESqZJ2s15JrmrHr0gUw5ovt_vvW-wVzef1EU6phhhwzYmwGyu-UZdNsQROYX550ppKL9OLCgizD858FBQ7P0x83E1KcTIki8b-e4OXyaqvP8_Cn2LnuQC6Zou5W40ZQA95HkNl7Q7WnhKZOJVu3Dkyjf-090pCeEDCdPo6Nvq7JiRYJnXX2Z3-JhhSXwzX2iOHNqLhrmxWkhu3ykzYQuHaRoLDQ" alt="Técnico configurando sistema de gravação e câmeras de segurança" class="w-full h-full object-cover" data-stitch-original-src="b4c638aabb5faddc===../../images/suporte_tecnico.jpg">
+              </div>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-sm flex-1">
+                <header class="flex items-center gap-gutter-sm">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-secondary-container text-secondary shrink-0">
+                    <span class="material-symbols-outlined" aria-hidden="true">settings_suggest</span>
+                  </span>
+                  <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Suporte Técnico</h3>
+                </header>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Orientação e assistência para configuração e funcionamento adequado do seu sistema de segurança.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 05 — SOBRE A EMPRESA -->
+      <section id="sobre" class="bg-surface py-section-sm md:py-section reveal-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6">
+            <div class="rounded-xl overflow-hidden border border-outline-variant aspect-[4/3] bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGZTOAlWwffo_PNwsajBqKvFoTlkfTRXWXkjAAfmR1zXZciOKMt6rJjVHMQZs4QZywG7bDc3IqwE_l_QZBn1NQxzWKfltIzo_mR2doAJFAkiaMRrJp3KDnyIKvk9lih_RXeHRYvMjVj3gut0I_YH_lK1vbHYIZ7a5_JwDpMCvxC07UcbpW3anXw-dsx5CNaU2EUsTCE_L4Wtbic7q4MgBgXD0cV047GKHBWgC-hvTidK4QLtrtNJOP" alt="Profissional da Silva Segurança Maricá realizando instalação cuidadosa em residência" class="w-full h-full object-cover" data-stitch-original-src="e54f37c59961986d===../../images/sobre_empresa.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Conheça a Silva Segurança Maricá</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Compromisso com a sua segurança.
+            </h2>
+
+            <div class="flex flex-col gap-gutter-md max-w-prose">
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                A Silva Segurança Maricá atua com soluções em câmeras de segurança, instalação, configuração e suporte técnico.
+              </p>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Nosso objetivo é oferecer um atendimento próximo e cuidadoso, ajudando cada cliente a encontrar a solução adequada para seu ambiente.
+              </p>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Trabalhamos com atenção aos detalhes, orientação clara e compromisso com a qualidade do serviço realizado.
+              </p>
+              <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                Mais do que instalar equipamentos, queremos proporcionar a você mais tranquilidade e controle sobre aquilo que realmente importa.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 06 — ACOMPANHAMENTO PELO CELULAR -->
+      <section class="bg-surface-container-low py-section-sm md:py-section reveal-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md order-2 lg:order-1">
+            <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Acesso Remoto</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Sua segurança mais perto de você.
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Com a configuração adequada do sistema, você pode acompanhar as imagens das suas câmeras diretamente pelo celular. Tenha mais praticidade para visualizar seus ambientes e consultar as imagens de acordo com os recursos disponíveis no equipamento instalado.
+            </p>
+
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md py-2">
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-secondary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Visualização pelo smartphone</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-secondary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Configuração do aplicativo</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-secondary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Orientação para utilização</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-secondary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Mais praticidade no uso</span>
+              </li>
+            </ul>
+
+            <div class="pt-2">
+              <a href="https://wa.me/5521999647878?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20configura%C3%A7%C3%A3o%20das%20c%C3%A2meras%20pelo%20celular." target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-secondary text-on-secondary font-label text-label-lg hover:bg-navy-deep transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-accent">
+                <span data-design-text-token="label-lg">Quero saber mais</span>
+                <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 order-1 lg:order-2">
+            <div class="rounded-xl overflow-hidden border border-outline-variant aspect-[4/3] bg-surface-container shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDgEZYa0m2cm1ibq8Y2Y0pj8MWub3lyzCNteOewsjLJ-iilOAGyfcElHih5lwm08oi_aulxeZkalL6ZTFm6EDRgj3CGmGaFHIDpp7IrVz3Z6Runnwy0vOqqAvojEH2g_9W9ybLkc7bBxp8fAV7J28HeZmkkXlXpW33FYfhEZh8mYI4IKLWrhBx7uL11L52-trm-TyWmReab81NP-dXBZYBtqoXtJLN5Lc3_tiPXtr0-5NawwSn31U4nijn6T-3AuzU" alt="Mão segurando smartphone com aplicativo exibindo múltiplas câmeras de segurança" class="w-full h-full object-cover" data-stitch-original-src="a59e8192ce0387d5===../../images/monitoramento_celular.jpg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 07 — DIFERENCIAIS -->
+      <section class="bg-navy-deep text-on-primary py-section-sm md:py-section reveal-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-sky-accent uppercase tracking-wider" data-design-text-token="label-md">Nossos Diferenciais</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">
+              Por que escolher a Silva Segurança Maricá?
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+            <div class="rounded-xl border border-primary-container/20 bg-primary-container/5 p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-sky-accent/15 text-sky-accent">
+                <span class="material-symbols-outlined" aria-hidden="true">handshake</span>
+              </span>
+              <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Atendimento próximo</h3>
+              <p class="font-body text-body-md text-primary-container" data-design-text-token="body-md">Entendimento das necessidades de cada cliente.</p>
+            </div>
+
+            <div class="rounded-xl border border-primary-container/20 bg-primary-container/5 p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-sky-accent/15 text-sky-accent">
+                <span class="material-symbols-outlined" aria-hidden="true">construction</span>
+              </span>
+              <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Instalação cuidadosa</h3>
+              <p class="font-body text-body-md text-primary-container" data-design-text-token="body-md">Atenção aos detalhes e à organização do serviço.</p>
+            </div>
+
+            <div class="rounded-xl border border-primary-container/20 bg-primary-container/5 p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-sky-accent/15 text-sky-accent">
+                <span class="material-symbols-outlined" aria-hidden="true">menu_book</span>
+              </span>
+              <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Orientação técnica</h3>
+              <p class="font-body text-body-md text-primary-container" data-design-text-token="body-md">Ajuda para entender e utilizar seu sistema.</p>
+            </div>
+
+            <div class="rounded-xl border border-primary-container/20 bg-primary-container/5 p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-sky-accent/15 text-sky-accent">
+                <span class="material-symbols-outlined" aria-hidden="true">tune</span>
+              </span>
+              <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Soluções adequadas</h3>
+              <p class="font-body text-body-md text-primary-container" data-design-text-token="body-md">Equipamentos e configurações de acordo com cada ambiente.</p>
+            </div>
+
+            <div class="rounded-xl border border-primary-container/20 bg-primary-container/5 p-gutter-lg flex flex-col gap-gutter-sm md:col-span-2 lg:col-span-1">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-sky-accent/15 text-sky-accent">
+                <span class="material-symbols-outlined" aria-hidden="true">map</span>
+              </span>
+              <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Atendimento regional</h3>
+              <p class="font-body text-body-md text-primary-container" data-design-text-token="body-md">Empresa localizada em Maricá, RJ.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 08 — AVALIAÇÕES -->
+      <section id="avaliacoes" class="bg-surface py-section-sm md:py-section reveal-section">
+        <div class="max-w-5xl mx-auto px-gutter-md md:px-gutter-lg text-center flex flex-col items-center gap-gutter-xl">
+          <div class="flex flex-col items-center gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Reputação no Google</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              A confiança dos clientes é nosso maior reconhecimento.
+            </h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              A satisfação de quem conhece nosso trabalho é o que nos motiva a continuar.
+            </p>
+          </div>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full max-w-xl bg-surface-container-low rounded-xl border border-outline-variant p-gutter-xl flex flex-col items-center gap-gutter-md">
+            <div class="flex items-center gap-1.5 text-tech-blue" aria-label="Avaliação 5 de 5 estrelas">
+              <span class="material-symbols-outlined" style="font-size: 32px; font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined" style="font-size: 32px; font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined" style="font-size: 32px; font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined" style="font-size: 32px; font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined" style="font-size: 32px; font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </div>
+
+            <div class="flex flex-col items-center gap-1">
+              <p class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">
+                5,0 ESTRELAS NO GOOGLE
+              </p>
+              <p class="font-label text-label-lg text-secondary tabular-nums" data-design-text-token="label-lg">
+                127 AVALIAÇÕES
+              </p>
+            </div>
+
+            <footer class="pt-2">
+              <a href="https://www.google.com/maps/place/Silva+Seguran%C3%A7a+Maric%C3%A1,+c%C3%A2meras/" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-primary text-on-primary font-label text-label-lg hover:bg-secondary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-accent whitespace-nowrap">
+                <span class="material-symbols-outlined text-sky-accent" aria-hidden="true">open_in_new</span>
+                <span data-design-text-token="label-lg">Ver avaliações no Google</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 09 — CHAMADA FINAL -->
+      <section class="bg-surface pb-section-sm md:pb-section reveal-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+          <div class="relative rounded-xl overflow-hidden bg-navy-deep min-h-[380px] flex items-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_U-LfECRVxKJyoQh6IGPQGAIq2_7wrQv6iA3wScbntrvah43cJNXyk4MzRoRSpxGOsBjhMtEZzWaZlIhoFNEPmP9msqe6mDdkBx5bU4ZgJqcSEpOaxpwfpnFdlzjCKatJNogr-sc2xpIkh78tupRAKVwu86MnZTFeZeA-SEBf3DVfeDpjITiGNmqUuK7DT_yDa_3doZeWZOvPIsOXRK_nY3dNPjGB_zNdAH2weJzEhm5DxFjAlKX8vxR34us2" alt="Fachada de residência contemporânea protegida com câmera de segurança instalada" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="9b0aca11852eb200===../../images/residencia_seguranca.jpg">
+            <div class="absolute inset-0 bg-gradient-to-r from-navy-deep/95 via-navy-deep/85 to-navy-deep/45" aria-hidden="true"></div>
+
+            <div class="relative z-10 p-gutter-lg md:p-gutter-xl lg:p-14 max-w-2xl flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">
+                Não deixe a segurança para depois.
+              </h2>
+              <p class="font-body text-body-lg text-primary-container text-pretty" data-design-text-token="body-lg">
+                Está pensando em instalar câmeras ou precisa de ajuda com seu sistema atual? Fale com a Silva Segurança Maricá e encontre uma solução adequada para seu ambiente.
+              </p>
+              <div class="pt-2">
+                <a href="https://wa.me/5521999647878?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20pelo%20WhatsApp." target="_blank" rel="noopener noreferrer" data-component-id="button-whatsapp" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95 transition-transform duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-accent whitespace-nowrap">
+                  <span data-design-text-token="label-lg">Orçamento pelo WhatsApp</span>
+                  <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO 10 — CONTATO -->
+      <section id="contato" class="bg-surface-container-low py-section-sm md:py-section reveal-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Informações de contato e imagem -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">Fale Conosco</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Solicite seu orçamento
+              </h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Preencha os dados ao lado e envie sua solicitação diretamente para o nosso WhatsApp.
+              </p>
+            </div>
+
+            <div class="rounded-xl overflow-hidden border border-outline-variant aspect-video bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9aHLQlT0eDqk9ToDAZxG49nd9ndWRr621EL19RTxjc3TCV2e2co9letuaW9MEKJZsZ17jZLbs6qUd9YjRi14ySz66I2_ukUq2YdYPZNAjis6TK-Tw7SHil8oq323IkpOIG2t0SzFh-j-y92R87QXXMSffS_bkNlTY2J-HKmZfwzDO2h4XrEIMOiV1LBlnEPosytEd_xmlMTKVz2Vh2Edk1cGdR9eHN_E-2WdfSAW84-S8MtV9sdyj" alt="Arquitetura residencial moderna com câmera de segurança em destaque" class="w-full h-full object-cover" data-stitch-original-src="ec848a8ed97ea667===../../images/banner_contato.jpg">
+            </div>
+
+            <div class="flex flex-col gap-gutter-md bg-surface rounded-xl p-gutter-lg border border-outline-variant">
+              <a href="https://wa.me/5521999647878" target="_blank" rel="noopener noreferrer" class="flex items-center gap-gutter-md text-on-surface hover:text-secondary transition-colors">
+                <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-secondary-container text-secondary shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                </span>
+                <span class="flex flex-col">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">WhatsApp</span>
+                  <span class="font-label text-label-lg tabular-nums" data-design-text-token="label-lg">(21) 99964-7878</span>
+                </span>
+              </a>
+
+              <a href="https://www.instagram.com/silvasegurancamarica/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-gutter-md text-on-surface hover:text-secondary transition-colors">
+                <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-secondary-container text-secondary shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
+                </span>
+                <span class="flex flex-col">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Instagram</span>
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">@silvasegurancamarica</span>
+                </span>
+              </a>
+
+              <a href="https://www.google.com/maps/place/Silva+Seguran%C3%A7a+Maric%C3%A1,+c%C3%A2meras/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-gutter-md text-on-surface hover:text-secondary transition-colors">
+                <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-secondary-container text-secondary shrink-0">
+                  <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+                </span>
+                <span class="flex flex-col">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Localização</span>
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Maricá — Rio de Janeiro</span>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Formulário funcional via WhatsApp -->
+          <div class="lg:col-span-7 bg-surface rounded-xl p-gutter-lg md:p-gutter-xl border border-outline-variant shadow-sm">
+            <form id="whatsapp-contact-form" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nome</span>
+                  <input id="form-nome" name="nome" type="text" required placeholder="Seu nome completo" class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-tech-blue focus:ring-2 focus:ring-sky-accent focus:outline-none transition-colors duration-state-change">
+                </label>
+
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">WhatsApp</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined absolute left-3 text-outline pointer-events-none" aria-hidden="true">call</span>
+                    <input id="form-whatsapp" name="whatsapp" type="tel" inputmode="numeric" required placeholder="(21) 99999-9999" class="w-full rounded-md border border-outline-variant bg-surface pl-10 pr-gutter-md py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-tech-blue focus:ring-2 focus:ring-sky-accent focus:outline-none transition-colors duration-state-change">
+                  </div>
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Tipo de ambiente</span>
+                  <select id="form-ambiente" name="ambiente" class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface focus:border-tech-blue focus:ring-2 focus:ring-sky-accent focus:outline-none transition-colors duration-state-change">
+                    <option value="Residencial">Residencial</option>
+                    <option value="Comercial">Comercial</option>
+                  </select>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs w-full">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">O que precisa</span>
+                  <select id="form-servico" name="servico" class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface focus:border-tech-blue focus:ring-2 focus:ring-sky-accent focus:outline-none transition-colors duration-state-change">
+                    <option value="Instalação">Instalação</option>
+                    <option value="Configuração">Configuração</option>
+                    <option value="Manutenção">Manutenção</option>
+                    <option value="Outro">Outro</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs w-full">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Mensagem</span>
+                <textarea id="form-mensagem" name="mensagem" rows="4" placeholder="Descreva brevemente o que você precisa para seu ambiente..." class="w-full rounded-md border border-outline-variant bg-surface px-gutter-md py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-tech-blue focus:ring-2 focus:ring-sky-accent focus:outline-none transition-colors duration-state-change"></textarea>
+              </label>
+
+              <div class="pt-2">
+                <button type="submit" data-component-id="button-whatsapp" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-whatsapp text-on-whatsapp font-label text-label-lg hover:opacity-95 transition-transform duration-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-accent">
+                  <span data-design-text-token="label-lg">Enviar solicitação</span>
+                  <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">send</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-navy-deep text-on-primary border-t border-primary-container/15 pb-24">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg pt-section-sm pb-gutter-lg">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-primary-container/15">
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-sky-accent/15 text-sky-accent shrink-0" aria-hidden="true">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <circle cx="12" cy="11" r="3"></circle>
+                </svg>
+              </span>
+              <span class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">SILVA SEGURANÇA MARICÁ</span>
+            </div>
+            <p class="font-body text-body-md text-primary-container max-w-sm text-pretty" data-design-text-token="body-md">
+              Soluções em câmeras de segurança, instalação, configuração e suporte técnico em Maricá e região.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-on-primary mb-1" data-design-text-token="title-md">Navegação</h3>
+            <a href="#inicio" class="font-body text-body-md text-primary-container hover:text-sky-accent transition-colors" data-design-text-token="body-md">Início</a>
+            <a href="#servicos" class="font-body text-body-md text-primary-container hover:text-sky-accent transition-colors" data-design-text-token="body-md">Serviços</a>
+            <a href="#sobre" class="font-body text-body-md text-primary-container hover:text-sky-accent transition-colors" data-design-text-token="body-md">Sobre nós</a>
+            <a href="#avaliacoes" class="font-body text-body-md text-primary-container hover:text-sky-accent transition-colors" data-design-text-token="body-md">Avaliações</a>
+            <a href="#contato" class="font-body text-body-md text-primary-container hover:text-sky-accent transition-colors" data-design-text-token="body-md">Contato</a>
+          </div>
+
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-on-primary mb-1" data-design-text-token="title-md">Contato</h3>
+            <a href="https://wa.me/5521999647878" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-primary-container hover:text-sky-accent transition-colors tabular-nums" data-design-text-token="body-md">
+              WhatsApp: (21) 99964-7878
+            </a>
+            <a href="https://www.instagram.com/silvasegurancamarica/" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-primary-container hover:text-sky-accent transition-colors" data-design-text-token="body-md">
+              Instagram: @silvasegurancamarica
+            </a>
+            <a href="https://www.google.com/maps/place/Silva+Seguran%C3%A7a+Maric%C3%A1,+c%C3%A2meras/" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-primary-container hover:text-sky-accent transition-colors" data-design-text-token="body-md">
+              Localização: Maricá — Rio de Janeiro
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-center sm:text-left">
+          <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
+            © 2026 Silva Segurança Maricá. Todos os direitos reservados.
+          </p>
+          <p class="font-body text-body-sm text-outline" data-design-text-token="body-sm">
+            Maricá — Rio de Janeiro
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- BOTÃO FLUTUANTE DE WHATSAPP -->
+  <a href="https://wa.me/5521999647878?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20atendimento." target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp com a Silva Segurança Maricá" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-gutter-sm px-gutter-md py-3.5 rounded-full bg-whatsapp text-on-whatsapp shadow-lg hover:scale-105 transition-transform duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-accent">
+    <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.25-1.672-1.25-3.188s.797-2.266 1.078-2.578c.281-.312.609-.391.813-.391.203 0 .406.016.578.016.188 0 .438-.078.688.531.25.609.859 2.109.938 2.266.078.156.125.344.016.547-.109.203-.156.328-.313.5-.156.172-.328.391-.469.516-.156.156-.328.328-.141.641.188.313.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.609 1.609.313.156.5.125.688-.078.188-.203.797-.938 1.016-1.25.219-.313.422-.266.719-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"></path>
+    </svg>
+    <span class="hidden sm:inline font-label text-label-md" data-design-text-token="label-md">WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const menu = document.getElementById('mobile-menu');
+      const links = document.querySelectorAll('.mobile-nav-link');
+
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          const isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden', !isHidden);
+          toggle.setAttribute('aria-expanded', String(isHidden));
+        });
+
+        links.forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      const form = document.getElementById('whatsapp-contact-form');
+      if (form) {
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          const nome = (document.getElementById('form-nome').value || '').trim();
+          const whatsapp = (document.getElementById('form-whatsapp').value || '').trim();
+          const ambiente = document.getElementById('form-ambiente').value || 'Residencial';
+          const servico = document.getElementById('form-servico').value || 'Instalação';
+          const mensagem = (document.getElementById('form-mensagem').value || '').trim();
+
+          const linhas = [
+            'Olá, Silva Segurança Maricá! Gostaria de solicitar um orçamento:',
+            '• Nome: ' + nome,
+            '• WhatsApp: ' + whatsapp,
+            '• Tipo de ambiente: ' + ambiente,
+            '• O que precisa: ' + servico
+          ];
+          if (mensagem) {
+            linhas.push('• Mensagem: ' + mensagem);
+          }
+
+          const url = 'https://wa.me/5521999647878?text=' + encodeURIComponent(linhas.join('\n'));
+          window.open(url, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      const heroForm = document.getElementById('hero-whatsapp-form');
+      if (heroForm) {
+        heroForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+          const nome = (document.getElementById('hero-nome').value || '').trim();
+          const whatsapp = (document.getElementById('hero-whatsapp').value || '').trim();
+          const servico = document.getElementById('hero-servico').value || 'Instalação de câmeras';
+
+          const linhas = [
+            'Olá, Silva Segurança Maricá! Gostaria de solicitar um orçamento:',
+            '• Nome: ' + nome,
+            '• WhatsApp: ' + whatsapp,
+            '• Serviço: ' + servico
+          ];
+
+          const url = 'https://wa.me/5521999647878?text=' + encodeURIComponent(linhas.join('\n'));
+          window.open(url, '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
